@@ -28,7 +28,7 @@ CV-Eval - это веб-приложение, разработанное для 
 
 1. Клонируйте репозиторий на свой локальный компьютер.
    ```bash
-   git clone https://github.com/zabojeb/cveval.git
+   git clone https://github.com/voropaew/cveval.git
    ```
 
 2. Установите зависимости.
